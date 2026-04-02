@@ -1,0 +1,341 @@
+body {
+
+    margin: 0;
+
+    background-color:green;
+
+    color: white;
+
+    font-family: Arial, sans-serif;
+
+}
+
+/*
+
+.navbar {
+
+    list-style: none;
+    display: flex;
+    gap: 30px;
+    padding: 20px;
+    margin: 0;
+
+}
+
+
+.navbar :hover {
+
+    background-color: green;
+    border-radius: 8px;
+    border: none;
+    padding: 5px 5px;
+    
+}
+
+*/
+
+/* NAVBAR CONTAINER */
+.navbar {
+list-style: none;
+display: flex;
+gap: 10px;
+margin: 0;
+padding: 0;
+}
+
+/* LINKS */
+.navbar a {
+text-decoration: none;
+color: white;
+font-weight: 500;
+padding: 8px 12px;
+border-radius: 6px;
+transition: 0.3s;
+}
+
+/* HOVER EFFECT */
+.navbar a:hover {
+background-color: green;
+}
+
+
+header {
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+    background-color: limegreen;
+    
+
+}
+
+
+.logo {
+
+    text-align: left;
+    font-size: 45px;
+    font-weight: bold;
+    margin: 2px 0;
+
+}
+
+.logo span {
+
+    color: blanchedalmond;
+   
+
+}
+
+/*
+.hero {
+ 
+      
+    text-align: center;
+    padding: 20px 30px;
+
+} 
+*/
+
+.hero {
+    background-image: 
+        linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+        url("farmpic.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    padding: 0 20px;
+}
+
+
+.hero h1 {
+
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.subtext {
+
+    font-size: 20px;
+    color: white;
+}
+
+.btn-container {
+    
+    display: flex;
+    justify-content: center;
+    margin-top: 5px;
+    margin-bottom: 20px;
+
+} 
+
+.btn-container :hover {
+
+    color: limegreen;
+}
+
+.cta-btn {
+
+    padding: 15px 30px;
+    font-size: 18px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+}
+
+.features {
+
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    padding: 60px 20px ;
+    flex: wrap; 
+
+}
+
+
+
+/*
+
+.about-features {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.feature-box {
+    flex: 1;
+    min-width: 220px;
+    padding: 20px;
+    border: 2px solid limegreen;
+    border-radius: 10px;
+}
+
+
+*/
+
+.card {
+
+    flex: 1;
+    min-width: 220px;
+    background-color: green transparent;
+    padding: 25px ;
+    width: 260px ;
+    text-align: center;
+    border: 2px solid limegreen;
+    border-radius: 10px;
+
+}
+
+/* about us page */
+
+.about-hero {
+    height: 50vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url("farmpic.jpg");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.about-hero h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.about-hero p {
+    font-size: 18px;
+}
+
+
+.about-content {
+    padding: 60px 10%;
+}
+
+.about-text {
+    max-width: 700px;
+    margin-bottom: 40px;
+}
+
+.about-text h2 {
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+/* FEATURES */
+.about-features {
+    display: flex;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.feature-box {
+    flex: 1;
+    min-width: 220px;
+    padding: 20px;
+    border: 2px solid limegreen;
+    border-radius: 10px;
+}
+
+/* CTA */
+.cta {
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.cta-btn {
+    padding: 12px 25px;
+    font-size: 16px;
+    background-color: limegreen;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.cta-btn:hover {
+    background-color: green;
+}
+
+/* Visit us page */
+
+/* VISIT HERO */
+.visit-hero {
+    height: 50vh;
+    background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+                url("farmpic.jpg");
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+}
+
+.visit-hero h1 {
+    font-size: 48px;
+    margin-bottom: 10px;
+}
+
+.visit-hero p {
+    font-size: 18px;
+}
+
+/* VISIT CONTENT */
+.visit-content {
+    display: flex;
+    gap: 50px;
+    padding: 60px 10%;
+    flex-wrap: wrap;
+}
+
+.visit-info {
+    flex: 1;
+    min-width: 280px;
+}
+
+.visit-info h2 {
+    margin-top: 20px;
+    font-size: 26px;
+}
+
+/* BOOKING SIDE */
+.visit-booking {
+    flex: 1;
+    min-width: 280px;
+} 
+
+.date-picker, .time-picker {
+    padding: 10px;
+    border-radius: 6px;
+    border: none;
+    margin-bottom: 10px;
+}
+
+.booking-box {
+    margin-top: 20px;
+    padding: 30px;
+    border: 2px solid limegreen;
+    border-radius: 10px;
+    text-align: center;
+}
+
+
